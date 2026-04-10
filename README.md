@@ -1,2 +1,16 @@
-# redesigned-sniffle
-瞎搞
+# 实验室新生入门主页
+
+这是一个适合在 VSCode 中直接运行的静态网页项目。
+
+## 运行方法
+
+1. 用 VSCode 打开本项目文件夹
+2. 双击 `index.html` 或使用 Live Server 打开
+3. 修改页面文字为你们实验室自己的真实内容
+
+## 项目特点
+
+- 单文件版本，适合新手
+- 使用 HTML + CSS + JavaScript
+- 包含三个核心功能：入门路线、资源导航、FAQ
+
